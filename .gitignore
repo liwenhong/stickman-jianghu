@@ -1,0 +1,17 @@
+# video / audio / archives
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+# images (kept locally)
+*.png
+*.jpg
+*.jpeg
+# python
+__pycache__/
+*.pyc
+# temp
+list.txt
+*.tmp
+.DS_Store
