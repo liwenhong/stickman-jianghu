@@ -1,0 +1,35 @@
+{
+  "output": "/home/hatch/workspace/goals/goal-4/files/火柴人江湖_15秒样片_竹林借路.mp4",
+  "duration": 15.0667,
+  "segments": [
+    {
+      "index": 0,
+      "source": "/home/hatch/workspace/goals/goal-4/pipeline-import/stickman-jianghu/sample15/intro_sample15.mp4",
+      "start": 0.0,
+      "end": 2.7,
+      "frames": 81
+    },
+    {
+      "index": 1,
+      "source": "/home/hatch/workspace/goals/goal-4/pipeline-import/stickman-jianghu/hybrid_assets/shen_qingyi/ai_shot1.mp4",
+      "start": 2.7,
+      "end": 7.7333,
+      "frames": 151
+    },
+    {
+      "index": 2,
+      "source": "/home/hatch/workspace/goals/goal-4/pipeline-import/stickman-jianghu/hybrid_assets/shen_qingyi/ai_shot2.mp4",
+      "start": 7.7333,
+      "end": 12.7667,
+      "frames": 151
+    },
+    {
+      "index": 3,
+      "source": "/home/hatch/workspace/goals/goal-4/pipeline-import/stickman-jianghu/sample15/outro_sample15.mp4",
+      "start": 12.7667,
+      "end": 15.0667,
+      "frames": 69
+    }
+  ],
+  "audio_wav": "/tmp/hybrid_stitch_vta_m7sm/unified.wav"
+}

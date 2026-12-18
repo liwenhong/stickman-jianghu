@@ -1,0 +1,1304 @@
+{
+  "title": "《火柴人江湖》第一回 · 青竹林",
+  "fps": 30,
+  "duration": 26.5,
+  "bg_seed": 42,
+  "combat_music_start": 4.2,
+  "combat_music_end": 22.3,
+  "contact_sheet_timestamps": [
+    1.3,
+    3.2,
+    5.1,
+    5.65,
+    8,
+    10.1,
+    13.05,
+    15.1,
+    19.3,
+    21.4,
+    23.1,
+    25.4
+  ],
+  "hit_stops": [
+    {
+      "t": 5.45,
+      "duration": 0.1
+    },
+    {
+      "t": 13,
+      "duration": 0.16
+    },
+    {
+      "t": 21.35,
+      "duration": 0.1
+    }
+  ],
+  "silence_windows": [
+    {
+      "start": 22.35,
+      "end": 23.85
+    }
+  ],
+  "camera_keyframes": [
+    {
+      "t": 0,
+      "x": 1520,
+      "y": 1310,
+      "zoom": 0.88,
+      "ease": "linear"
+    },
+    {
+      "t": 2.3,
+      "x": 1520,
+      "y": 1310,
+      "zoom": 0.88,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 3,
+      "x": 1360,
+      "y": 1350,
+      "zoom": 1.06,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 4.1,
+      "x": 1360,
+      "y": 1350,
+      "zoom": 1.06,
+      "ease": "linear"
+    },
+    {
+      "t": 4.6,
+      "x": 1740,
+      "y": 1310,
+      "zoom": 0.78,
+      "ease": "ease_out"
+    },
+    {
+      "t": 6.9,
+      "x": 1740,
+      "y": 1310,
+      "zoom": 0.78,
+      "ease": "linear"
+    },
+    {
+      "t": 7.45,
+      "x": 1720,
+      "y": 1455,
+      "zoom": 1.48,
+      "ease": "snappy"
+    },
+    {
+      "t": 8.95,
+      "x": 1720,
+      "y": 1455,
+      "zoom": 1.48,
+      "ease": "linear"
+    },
+    {
+      "t": 9.55,
+      "x": 2110,
+      "y": 1430,
+      "zoom": 1.24,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 10.95,
+      "x": 2110,
+      "y": 1430,
+      "zoom": 1.24,
+      "ease": "linear"
+    },
+    {
+      "t": 11.4,
+      "x": 1900,
+      "y": 1355,
+      "zoom": 0.94,
+      "ease": "ease_out"
+    },
+    {
+      "t": 12.7,
+      "x": 1870,
+      "y": 1360,
+      "zoom": 0.96,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 13,
+      "x": 1860,
+      "y": 1420,
+      "zoom": 1.22,
+      "ease": "snappy"
+    },
+    {
+      "t": 13.4,
+      "x": 1860,
+      "y": 1420,
+      "zoom": 1.22,
+      "ease": "linear"
+    },
+    {
+      "t": 13.9,
+      "x": 1840,
+      "y": 1345,
+      "zoom": 0.9,
+      "ease": "ease_out"
+    },
+    {
+      "t": 15.2,
+      "x": 1760,
+      "y": 1310,
+      "zoom": 0.88,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 16.8,
+      "x": 1780,
+      "y": 1355,
+      "zoom": 0.94,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 17.8,
+      "x": 1840,
+      "y": 1350,
+      "zoom": 0.84,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 20.9,
+      "x": 1780,
+      "y": 1350,
+      "zoom": 0.86,
+      "ease": "ease_in_out"
+    },
+    {
+      "t": 21.35,
+      "x": 1540,
+      "y": 1370,
+      "zoom": 0.98,
+      "ease": "dash"
+    },
+    {
+      "t": 22.3,
+      "x": 1340,
+      "y": 1400,
+      "zoom": 1.1,
+      "ease": "ease_out"
+    },
+    {
+      "t": 23.85,
+      "x": 1340,
+      "y": 1400,
+      "zoom": 1.1,
+      "ease": "linear"
+    },
+    {
+      "t": 24.6,
+      "x": 1340,
+      "y": 1415,
+      "zoom": 1.16,
+      "ease": "ease_out"
+    },
+    {
+      "t": 26.5,
+      "x": 1340,
+      "y": 1415,
+      "zoom": 1.16,
+      "ease": "linear"
+    }
+  ],
+  "shakes": [
+    {
+      "t": 5.38,
+      "duration": 0.32,
+      "intensity": 28
+    },
+    {
+      "t": 11.75,
+      "duration": 0.22,
+      "intensity": 20
+    },
+    {
+      "t": 13,
+      "duration": 0.38,
+      "intensity": 34
+    },
+    {
+      "t": 14.3,
+      "duration": 0.2,
+      "intensity": 18
+    },
+    {
+      "t": 16.05,
+      "duration": 0.22,
+      "intensity": 22
+    },
+    {
+      "t": 16.85,
+      "duration": 0.24,
+      "intensity": 24
+    },
+    {
+      "t": 18.4,
+      "duration": 2.3,
+      "intensity": 14
+    },
+    {
+      "t": 21.35,
+      "duration": 0.32,
+      "intensity": 32
+    },
+    {
+      "t": 24.35,
+      "duration": 0.24,
+      "intensity": 16
+    }
+  ],
+  "characters": [
+    {
+      "id": "blue",
+      "color": [
+        29,
+        99,
+        220,
+        255
+      ],
+      "weapon_color": [
+        24,
+        24,
+        28,
+        255
+      ],
+      "weapon_len": 156,
+      "headband": true,
+      "keyframes": [
+        {
+          "t": 0,
+          "x": 1220,
+          "facing": 1,
+          "pose": "stand_calm",
+          "ease": "linear"
+        },
+        {
+          "t": 2.4,
+          "x": 1220,
+          "facing": 1,
+          "pose": "stand_calm",
+          "ease": "linear"
+        },
+        {
+          "t": 2.75,
+          "x": 1220,
+          "facing": 1,
+          "pose": "hand_on_hilt",
+          "ease": "ease_out"
+        },
+        {
+          "t": 4.2,
+          "x": 1220,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "ease_out"
+        },
+        {
+          "t": 5.05,
+          "x": 1260,
+          "facing": 1,
+          "pose": "slash_windup",
+          "ease": "ease_in"
+        },
+        {
+          "t": 5.38,
+          "x": 1710,
+          "facing": 1,
+          "pose": "slash_sweep",
+          "ease": "dash"
+        },
+        {
+          "t": 5.75,
+          "x": 1730,
+          "facing": 1,
+          "pose": "slash_follow",
+          "ease": "ease_out"
+        },
+        {
+          "t": 7.2,
+          "x": 1720,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "ease_in_out"
+        },
+        {
+          "t": 11.2,
+          "x": 1720,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "linear"
+        },
+        {
+          "t": 11.75,
+          "x": 1790,
+          "facing": 1,
+          "pose": "parry_high",
+          "ease": "snappy"
+        },
+        {
+          "t": 12.25,
+          "x": 1760,
+          "facing": 1,
+          "pose": "slash_sweep",
+          "ease": "dash"
+        },
+        {
+          "t": 12.98,
+          "x": 1735,
+          "facing": 1,
+          "pose": "x_clash",
+          "ease": "snappy"
+        },
+        {
+          "t": 13.35,
+          "x": 1735,
+          "facing": 1,
+          "pose": "x_clash",
+          "ease": "linear"
+        },
+        {
+          "t": 13.85,
+          "x": 1650,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "ease_out"
+        },
+        {
+          "t": 14.3,
+          "x": 1730,
+          "facing": 1,
+          "pose": "parry_high",
+          "ease": "snappy"
+        },
+        {
+          "t": 14.8,
+          "x": 1710,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "ease_out"
+        },
+        {
+          "t": 15.5,
+          "x": 1920,
+          "facing": -1,
+          "pose": "ready_stance",
+          "ease": "ease_in_out"
+        },
+        {
+          "t": 16.05,
+          "x": 1850,
+          "facing": -1,
+          "pose": "x_clash",
+          "ease": "snappy"
+        },
+        {
+          "t": 16.85,
+          "x": 1830,
+          "facing": -1,
+          "pose": "parry_high",
+          "ease": "snappy"
+        },
+        {
+          "t": 17.6,
+          "x": 1490,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "ease_out",
+          "jump_arc": 95
+        },
+        {
+          "t": 18.4,
+          "x": 1490,
+          "facing": 1,
+          "pose": "brace_wave",
+          "ease": "snappy"
+        },
+        {
+          "t": 20.6,
+          "x": 1390,
+          "facing": 1,
+          "pose": "brace_wave",
+          "ease": "ease_out"
+        },
+        {
+          "t": 21.25,
+          "x": 1440,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "ease_out"
+        },
+        {
+          "t": 21.65,
+          "x": 1510,
+          "facing": 1,
+          "pose": "iai_still",
+          "ease": "ease_out"
+        },
+        {
+          "t": 23.85,
+          "x": 1510,
+          "facing": 1,
+          "pose": "iai_still",
+          "ease": "linear"
+        },
+        {
+          "t": 24.22,
+          "x": 1515,
+          "facing": 1,
+          "pose": "kneel_hurt",
+          "ease": "ease_in"
+        },
+        {
+          "t": 24.58,
+          "x": 1545,
+          "facing": 1,
+          "pose": "collapse_flat",
+          "ease": "ease_in"
+        },
+        {
+          "t": 26.5,
+          "x": 1545,
+          "facing": 1,
+          "pose": "collapse_flat",
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "purple",
+      "color": [
+        123,
+        44,
+        191,
+        255
+      ],
+      "weapon_color": [
+        123,
+        44,
+        191,
+        255
+      ],
+      "weapon_glow": [
+        199,
+        125,
+        255,
+        130
+      ],
+      "weapon_len": 166,
+      "keyframes": [
+        {
+          "t": 8.8,
+          "x": 2120,
+          "facing": -1,
+          "pose": "boss_idle",
+          "ease": "linear"
+        },
+        {
+          "t": 11.1,
+          "x": 2120,
+          "facing": -1,
+          "pose": "boss_idle",
+          "ease": "linear"
+        },
+        {
+          "t": 11.75,
+          "x": 1920,
+          "facing": -1,
+          "pose": "slash_sweep",
+          "ease": "dash"
+        },
+        {
+          "t": 12.25,
+          "x": 1960,
+          "facing": -1,
+          "pose": "parry_high",
+          "ease": "snappy"
+        },
+        {
+          "t": 12.98,
+          "x": 1985,
+          "facing": -1,
+          "pose": "x_clash",
+          "ease": "snappy"
+        },
+        {
+          "t": 13.35,
+          "x": 1985,
+          "facing": -1,
+          "pose": "x_clash",
+          "ease": "linear"
+        },
+        {
+          "t": 13.85,
+          "x": 2080,
+          "facing": -1,
+          "pose": "ready_stance",
+          "ease": "ease_out"
+        },
+        {
+          "t": 14.3,
+          "x": 1890,
+          "facing": -1,
+          "pose": "slash_sweep",
+          "ease": "dash"
+        },
+        {
+          "t": 14.65,
+          "x": 2020,
+          "facing": -1,
+          "pose": "ready_stance",
+          "ease": "ease_out"
+        },
+        {
+          "t": 15.45,
+          "x": 1540,
+          "facing": 1,
+          "pose": "leap_vault",
+          "ease": "ease_in_out",
+          "jump_arc": 310
+        },
+        {
+          "t": 15.65,
+          "x": 1540,
+          "facing": 1,
+          "pose": "ready_stance",
+          "ease": "ease_out"
+        },
+        {
+          "t": 16.05,
+          "x": 1630,
+          "facing": 1,
+          "pose": "x_clash",
+          "ease": "dash"
+        },
+        {
+          "t": 16.85,
+          "x": 1700,
+          "facing": 1,
+          "pose": "slash_sweep",
+          "ease": "snappy"
+        },
+        {
+          "t": 17.65,
+          "x": 2240,
+          "facing": -1,
+          "pose": "boss_charge",
+          "ease": "ease_out",
+          "jump_arc": 150
+        },
+        {
+          "t": 18.25,
+          "x": 2240,
+          "facing": -1,
+          "pose": "boss_charge",
+          "ease": "linear"
+        },
+        {
+          "t": 18.6,
+          "x": 2170,
+          "facing": -1,
+          "pose": "slash_sweep",
+          "ease": "dash"
+        },
+        {
+          "t": 20.6,
+          "x": 2170,
+          "facing": -1,
+          "pose": "slash_follow",
+          "ease": "ease_out"
+        },
+        {
+          "t": 21.15,
+          "x": 2140,
+          "facing": -1,
+          "pose": "iai_crouch",
+          "ease": "ease_in"
+        },
+        {
+          "t": 21.52,
+          "x": 1160,
+          "facing": -1,
+          "pose": "dash_forward",
+          "ease": "dash"
+        },
+        {
+          "t": 21.8,
+          "x": 1150,
+          "facing": -1,
+          "pose": "iai_still",
+          "ease": "ease_out"
+        },
+        {
+          "t": 24.45,
+          "x": 1150,
+          "facing": -1,
+          "pose": "iai_still",
+          "ease": "linear"
+        },
+        {
+          "t": 24.85,
+          "x": 1150,
+          "facing": 1,
+          "pose": "boss_idle",
+          "ease": "ease_out"
+        },
+        {
+          "t": 26.5,
+          "x": 1150,
+          "facing": 1,
+          "pose": "boss_idle",
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "scout1",
+      "color": [
+        24,
+        24,
+        28,
+        255
+      ],
+      "weapon_color": [
+        32,
+        32,
+        36,
+        255
+      ],
+      "weapon_len": 128,
+      "scale": 0.96,
+      "shatter_time": 5.42,
+      "shatter_dir": 1,
+      "keyframes": [
+        {
+          "t": 0,
+          "x": 1960,
+          "facing": -1,
+          "pose": "leap_air",
+          "ease": "linear",
+          "y_air": 80
+        },
+        {
+          "t": 0.55,
+          "x": 1780,
+          "facing": -1,
+          "pose": "ready_stance",
+          "ease": "ease_out",
+          "y_air": 0
+        },
+        {
+          "t": 0.85,
+          "x": 1780,
+          "facing": -1,
+          "pose": "point_taunt",
+          "ease": "ease_out"
+        },
+        {
+          "t": 4.1,
+          "x": 1780,
+          "facing": -1,
+          "pose": "point_taunt",
+          "ease": "linear"
+        },
+        {
+          "t": 4.5,
+          "x": 1700,
+          "facing": -1,
+          "pose": "dash_forward",
+          "ease": "ease_in"
+        },
+        {
+          "t": 5.45,
+          "x": 1580,
+          "facing": -1,
+          "pose": "slash_sweep",
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "scout2",
+      "color": [
+        24,
+        24,
+        28,
+        255
+      ],
+      "weapon_color": [
+        32,
+        32,
+        36,
+        255
+      ],
+      "weapon_len": 126,
+      "scale": 0.94,
+      "shatter_time": 5.46,
+      "shatter_dir": 1,
+      "keyframes": [
+        {
+          "t": 0.15,
+          "x": 2080,
+          "facing": -1,
+          "pose": "leap_air",
+          "ease": "linear",
+          "y_air": 90
+        },
+        {
+          "t": 0.7,
+          "x": 1920,
+          "facing": -1,
+          "pose": "ready_stance",
+          "ease": "ease_out",
+          "y_air": 0
+        },
+        {
+          "t": 4.2,
+          "x": 1920,
+          "facing": -1,
+          "pose": "ready_stance",
+          "ease": "linear"
+        },
+        {
+          "t": 5.48,
+          "x": 1690,
+          "facing": -1,
+          "pose": "dash_forward",
+          "ease": "ease_in"
+        }
+      ]
+    },
+    {
+      "id": "mob3",
+      "color": [
+        24,
+        24,
+        28,
+        255
+      ],
+      "weapon_color": [
+        32,
+        32,
+        36,
+        255
+      ],
+      "weapon_len": 124,
+      "scale": 0.95,
+      "shatter_time": 5.5,
+      "shatter_dir": 1,
+      "keyframes": [
+        {
+          "t": 4.2,
+          "x": 2340,
+          "facing": -1,
+          "pose": "leap_air",
+          "ease": "linear"
+        },
+        {
+          "t": 4.95,
+          "x": 1920,
+          "facing": -1,
+          "pose": "leap_vault",
+          "ease": "ease_in_out",
+          "jump_arc": 240
+        },
+        {
+          "t": 5.52,
+          "x": 1760,
+          "facing": -1,
+          "pose": "dash_forward",
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "mob4",
+      "color": [
+        24,
+        24,
+        28,
+        255
+      ],
+      "weapon_color": [
+        32,
+        32,
+        36,
+        255
+      ],
+      "weapon_len": 124,
+      "scale": 0.93,
+      "shatter_time": 5.53,
+      "shatter_dir": 1,
+      "keyframes": [
+        {
+          "t": 4.35,
+          "x": 2440,
+          "facing": -1,
+          "pose": "leap_air",
+          "ease": "linear"
+        },
+        {
+          "t": 5.1,
+          "x": 1990,
+          "facing": -1,
+          "pose": "leap_vault",
+          "ease": "ease_in_out",
+          "jump_arc": 255
+        },
+        {
+          "t": 5.55,
+          "x": 1830,
+          "facing": -1,
+          "pose": "dash_forward",
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "mob5",
+      "color": [
+        24,
+        24,
+        28,
+        255
+      ],
+      "weapon_color": [
+        32,
+        32,
+        36,
+        255
+      ],
+      "weapon_len": 124,
+      "scale": 0.95,
+      "shatter_time": 5.56,
+      "shatter_dir": 1,
+      "keyframes": [
+        {
+          "t": 4.5,
+          "x": 2520,
+          "facing": -1,
+          "pose": "leap_air",
+          "ease": "linear"
+        },
+        {
+          "t": 5.25,
+          "x": 2060,
+          "facing": -1,
+          "pose": "leap_vault",
+          "ease": "ease_in_out",
+          "jump_arc": 235
+        },
+        {
+          "t": 5.58,
+          "x": 1900,
+          "facing": -1,
+          "pose": "dash_forward",
+          "ease": "linear"
+        }
+      ]
+    }
+  ],
+  "slash_arcs": [
+    {
+      "t": 5.3,
+      "dur": 0.28,
+      "x": 1650,
+      "y": 1470,
+      "radius": 225,
+      "start_deg": -135,
+      "end_deg": 35,
+      "color": [
+        29,
+        99,
+        220,
+        220
+      ],
+      "width": 38
+    },
+    {
+      "t": 5.34,
+      "dur": 0.24,
+      "x": 1680,
+      "y": 1475,
+      "radius": 195,
+      "start_deg": -120,
+      "end_deg": 25,
+      "color": [
+        240,
+        248,
+        255,
+        210
+      ],
+      "width": 16
+    },
+    {
+      "t": 11.7,
+      "dur": 0.2,
+      "x": 1860,
+      "y": 1460,
+      "radius": 155,
+      "start_deg": 110,
+      "end_deg": 250,
+      "color": [
+        157,
+        78,
+        221,
+        210
+      ],
+      "width": 28
+    },
+    {
+      "t": 12.22,
+      "dur": 0.2,
+      "x": 1810,
+      "y": 1460,
+      "radius": 150,
+      "start_deg": -110,
+      "end_deg": 40,
+      "color": [
+        29,
+        99,
+        220,
+        210
+      ],
+      "width": 26
+    },
+    {
+      "t": 14.26,
+      "dur": 0.2,
+      "x": 1810,
+      "y": 1455,
+      "radius": 155,
+      "start_deg": 120,
+      "end_deg": 260,
+      "color": [
+        157,
+        78,
+        221,
+        210
+      ],
+      "width": 26
+    },
+    {
+      "t": 16.8,
+      "dur": 0.22,
+      "x": 1765,
+      "y": 1460,
+      "radius": 160,
+      "start_deg": -90,
+      "end_deg": 75,
+      "color": [
+        157,
+        78,
+        221,
+        215
+      ],
+      "width": 28
+    }
+  ],
+  "sparks": [
+    {
+      "t": 11.75,
+      "dur": 0.3,
+      "x": 1855,
+      "y": 1455,
+      "color": [
+        255,
+        214,
+        102,
+        255
+      ]
+    },
+    {
+      "t": 13,
+      "dur": 0.45,
+      "x": 1860,
+      "y": 1435,
+      "color": [
+        255,
+        224,
+        120,
+        255
+      ]
+    },
+    {
+      "t": 14.3,
+      "dur": 0.28,
+      "x": 1805,
+      "y": 1445,
+      "color": [
+        255,
+        214,
+        102,
+        255
+      ]
+    },
+    {
+      "t": 16.05,
+      "dur": 0.32,
+      "x": 1745,
+      "y": 1440,
+      "color": [
+        224,
+        170,
+        255,
+        255
+      ]
+    },
+    {
+      "t": 16.85,
+      "dur": 0.3,
+      "x": 1765,
+      "y": 1445,
+      "color": [
+        255,
+        214,
+        102,
+        255
+      ]
+    },
+    {
+      "t": 19.65,
+      "dur": 0.35,
+      "x": 1495,
+      "y": 1455,
+      "color": [
+        199,
+        125,
+        255,
+        255
+      ]
+    }
+  ],
+  "energy_waves": [
+    {
+      "t_start": 18.35,
+      "t_end": 20.85,
+      "x_start": 2140,
+      "x_end": 1470,
+      "y": 1410,
+      "radius": 300,
+      "displacement": 86
+    }
+  ],
+  "iai_flashes": [
+    {
+      "t": 21.34,
+      "dur": 0.38,
+      "y": 1450
+    }
+  ],
+  "emotions": [
+    {
+      "kind": "glint",
+      "target": "blue",
+      "t_start": 2.65,
+      "t_end": 3.35,
+      "dx": 24,
+      "dy": -12
+    },
+    {
+      "kind": "aura",
+      "target": "purple",
+      "t_start": 9,
+      "t_end": 11,
+      "dx": 0,
+      "dy": -20
+    },
+    {
+      "kind": "!",
+      "target": "blue",
+      "t_start": 10.6,
+      "t_end": 11.4,
+      "dx": 0,
+      "dy": -46
+    },
+    {
+      "kind": "aura",
+      "target": "purple",
+      "t_start": 17.6,
+      "t_end": 18.5,
+      "dx": 0,
+      "dy": -20
+    }
+  ],
+  "dialogues": [
+    {
+      "style": "caption",
+      "position": "top_title",
+      "t_start": 0.2,
+      "t_end": 2.4,
+      "text": "《火柴人江湖》第一回 · 青竹林"
+    },
+    {
+      "style": "bubble",
+      "speaker": "scout1",
+      "t_start": 0.85,
+      "t_end": 2.55,
+      "text": "交出《青竹剑谱》，饶你不死！",
+      "accent": [
+        30,
+        30,
+        34,
+        245
+      ]
+    },
+    {
+      "style": "bubble",
+      "speaker": "blue",
+      "t_start": 2.65,
+      "t_end": 4.15,
+      "text": "想要？拿命来换。",
+      "accent": [
+        29,
+        99,
+        220,
+        245
+      ]
+    },
+    {
+      "style": "bubble",
+      "speaker": "purple",
+      "t_start": 9.45,
+      "t_end": 11.05,
+      "text": "有点意思……接我一招。",
+      "accent": [
+        123,
+        44,
+        191,
+        245
+      ]
+    },
+    {
+      "style": "caption",
+      "position": "bottom",
+      "t_start": 24.45,
+      "t_end": 26.5,
+      "text": "剑谱不在他身上……",
+      "subtext": "—— 下集待续 ——"
+    }
+  ],
+  "audio_cues": [
+    {
+      "kind": "unsheathe",
+      "t": 2.65,
+      "gain": 0.75,
+      "pan": -0.2
+    },
+    {
+      "kind": "whoosh",
+      "t": 4.55,
+      "dur": 0.25,
+      "gain": 0.5,
+      "pan": 0.3
+    },
+    {
+      "kind": "whoosh",
+      "t": 5.25,
+      "dur": 0.28,
+      "gain": 0.85,
+      "pan": 0
+    },
+    {
+      "kind": "shatter",
+      "t": 5.42,
+      "gain": 0.85,
+      "pan": 0.2
+    },
+    {
+      "kind": "boss_boom",
+      "t": 9.15,
+      "gain": 0.8,
+      "pan": 0.25
+    },
+    {
+      "kind": "whoosh",
+      "t": 11.45,
+      "dur": 0.2,
+      "gain": 0.65,
+      "pan": 0.2
+    },
+    {
+      "kind": "clang",
+      "t": 11.75,
+      "freq": 1180,
+      "gain": 0.75,
+      "pan": 0
+    },
+    {
+      "kind": "whoosh",
+      "t": 12.18,
+      "dur": 0.18,
+      "gain": 0.55,
+      "pan": -0.1
+    },
+    {
+      "kind": "clang",
+      "t": 13,
+      "freq": 1020,
+      "gain": 0.95,
+      "pan": 0
+    },
+    {
+      "kind": "clang",
+      "t": 14.3,
+      "freq": 1320,
+      "gain": 0.72,
+      "pan": 0
+    },
+    {
+      "kind": "whoosh",
+      "t": 14.95,
+      "dur": 0.3,
+      "gain": 0.7,
+      "pan": -0.15
+    },
+    {
+      "kind": "clang",
+      "t": 16.05,
+      "freq": 1240,
+      "gain": 0.8,
+      "pan": -0.1
+    },
+    {
+      "kind": "clang",
+      "t": 16.85,
+      "freq": 1100,
+      "gain": 0.8,
+      "pan": 0
+    },
+    {
+      "kind": "wave_roar",
+      "t": 18.3,
+      "dur": 2.55,
+      "gain": 0.85,
+      "pan": 0
+    },
+    {
+      "kind": "iai_flash",
+      "t": 21.32,
+      "gain": 0.95,
+      "pan": -0.1
+    },
+    {
+      "kind": "thud",
+      "t": 24.35,
+      "gain": 0.9,
+      "pan": 0.15
+    },
+    {
+      "kind": "end_chord",
+      "t": 24.45,
+      "gain": 0.85,
+      "pan": 0
+    }
+  ]
+}

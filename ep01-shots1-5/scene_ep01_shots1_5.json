@@ -1,0 +1,1263 @@
+{
+  "fps": 30,
+  "scenes": {
+    "shot1": {
+      "duration": 6.2,
+      "bg_kind": "hall",
+      "bg_seed": 7,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1760,
+          "y": 1300,
+          "zoom": 0.75,
+          "ease": "linear"
+        },
+        {
+          "t": 6.2,
+          "x": 1720,
+          "y": 1290,
+          "zoom": 0.79,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "master",
+          "color": [
+            24,
+            92,
+            64,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_master",
+              "ground_dy": -140
+            }
+          ],
+          "beard": true,
+          "scale": 1.08,
+          "has_weapon": false
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1780,
+              "facing": -1,
+              "pose": "kneel_both"
+            },
+            {
+              "t": 3.2,
+              "x": 1780,
+              "facing": -1,
+              "pose": "kneel_both",
+              "pose_override": {
+                "head": 14
+              }
+            },
+            {
+              "t": 6.2,
+              "x": 1780,
+              "facing": -1,
+              "pose": "kneel_both",
+              "pose_override": {
+                "head": 8
+              }
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "broken_spear",
+          "has_weapon": false
+        },
+        {
+          "id": "disc_a",
+          "color": [
+            70,
+            72,
+            76,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2060,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.94,
+          "has_weapon": false
+        },
+        {
+          "id": "zhao",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2240,
+              "facing": -1,
+              "pose": "hand_on_hilt"
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 140
+        },
+        {
+          "id": "disc_b",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2440,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.96,
+          "has_weapon": false
+        }
+      ],
+      "props": [
+        {
+          "kind": "spear_ground",
+          "x": 1480,
+          "flip": 1
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "caption",
+          "position": "top_title",
+          "text": "《火柴人江湖》第一集 · 逐出师门",
+          "t_start": 0.0,
+          "t_end": 1.7,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        },
+        {
+          "style": "caption",
+          "position": "bottom",
+          "text": "我叫沈青衣，青云门外门弟子。",
+          "t_start": 0.35,
+          "t_end": 3.1,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        },
+        {
+          "style": "caption",
+          "position": "bottom",
+          "text": "今天，是我被逐出师门的日子。",
+          "t_start": 3.1,
+          "t_end": 6.0,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        }
+      ]
+    },
+    "shot2": {
+      "duration": 5.6,
+      "bg_kind": "hall",
+      "bg_seed": 7,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1300,
+          "y": 1250,
+          "zoom": 1.02,
+          "ease": "linear"
+        },
+        {
+          "t": 5.6,
+          "x": 1240,
+          "y": 1230,
+          "zoom": 1.12,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "master",
+          "color": [
+            24,
+            92,
+            64,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_master",
+              "ground_dy": -140
+            },
+            {
+              "t": 3.7,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_master",
+              "ground_dy": -140
+            },
+            {
+              "t": 4.05,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_raise",
+              "ground_dy": -140,
+              "ease": "ease_out"
+            },
+            {
+              "t": 4.25,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_slam",
+              "ground_dy": -140,
+              "ease": "dash"
+            },
+            {
+              "t": 5.6,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_slam",
+              "ground_dy": -140
+            }
+          ],
+          "beard": true,
+          "scale": 1.08,
+          "has_weapon": false
+        },
+        {
+          "id": "disc_a",
+          "color": [
+            70,
+            72,
+            76,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1640,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.92,
+          "has_weapon": false
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1900,
+              "facing": -1,
+              "pose": "kneel_both"
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "broken_spear",
+          "has_weapon": false
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "master",
+          "text": "沈青衣！私闯禁地，偷学禁枪！",
+          "t_start": 0.4,
+          "t_end": 2.95,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            24,
+            92,
+            64,
+            245
+          ],
+          "dx": 120
+        },
+        {
+          "style": "bubble",
+          "speaker": "master",
+          "text": "即日起，逐出青云门！",
+          "t_start": 3.05,
+          "t_end": 5.35,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            24,
+            92,
+            64,
+            245
+          ],
+          "dx": 120
+        }
+      ]
+    },
+    "shot3": {
+      "duration": 8.2,
+      "bg_kind": "hall",
+      "bg_seed": 7,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1980,
+          "y": 1280,
+          "zoom": 0.88,
+          "ease": "linear"
+        },
+        {
+          "t": 8.2,
+          "x": 1840,
+          "y": 1270,
+          "zoom": 0.94,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "master",
+          "color": [
+            24,
+            92,
+            64,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_master",
+              "ground_dy": -140
+            }
+          ],
+          "beard": true,
+          "scale": 1.08,
+          "has_weapon": false
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1680,
+              "facing": 1,
+              "pose": "kneel_both",
+              "pose_override": {
+                "head": 30
+              }
+            },
+            {
+              "t": 4.25,
+              "x": 1680,
+              "facing": 1,
+              "pose": "kneel_both",
+              "pose_override": {
+                "head": 34
+              }
+            },
+            {
+              "t": 5.0,
+              "x": 1680,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 5.5,
+              "x": 1680,
+              "facing": 1,
+              "pose": "salute",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 6.1,
+              "x": 1680,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 8.2,
+              "x": 1680,
+              "facing": 1,
+              "pose": "stand_calm"
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "broken_spear",
+          "has_weapon": false
+        },
+        {
+          "id": "zhao",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0.0,
+              "x": 2340.0,
+              "facing": -1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 0.4,
+              "x": 2290.0,
+              "facing": -1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 0.8,
+              "x": 2240.0,
+              "facing": -1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 1.2,
+              "x": 2190.0,
+              "facing": -1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 1.6,
+              "x": 2140,
+              "facing": -1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 1.9,
+              "x": 2140,
+              "facing": -1,
+              "pose": "point_taunt",
+              "ease": "ease_out"
+            },
+            {
+              "t": 3.35,
+              "x": 2140,
+              "facing": -1,
+              "pose": "point_taunt"
+            },
+            {
+              "t": 3.55,
+              "x": 2100,
+              "facing": -1,
+              "pose": "stomp_raise",
+              "ease": "ease_out"
+            },
+            {
+              "t": 3.68,
+              "x": 2060,
+              "facing": -1,
+              "pose": "stomp_down",
+              "ease": "dash"
+            },
+            {
+              "t": 4.25,
+              "x": 2060,
+              "facing": -1,
+              "pose": "stomp_down"
+            },
+            {
+              "t": 4.7,
+              "x": 2160,
+              "facing": -1,
+              "pose": "stand_calm",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 8.2,
+              "x": 2160,
+              "facing": -1,
+              "pose": "hand_on_hilt"
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 140
+        },
+        {
+          "id": "disc_b",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2460,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.96,
+          "has_weapon": false
+        }
+      ],
+      "props": [
+        {
+          "kind": "spear_ground",
+          "x": 1760,
+          "t_start": 0,
+          "t_end": 3.67
+        },
+        {
+          "kind": "broken_spear_ground",
+          "x": 1760,
+          "t_start": 3.68,
+          "t_end": 8.2
+        }
+      ],
+      "emotions": [
+        {
+          "kind": "glint",
+          "target": "shen",
+          "t_start": 5.0,
+          "t_end": 5.9,
+          "dx": 34,
+          "dy": -62
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "zhao",
+          "text": "师弟，废物就该有废物的样子。",
+          "t_start": 0.6,
+          "t_end": 3.5,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            35,
+            52,
+            110,
+            245
+          ],
+          "dx": -60
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "行。枪断了，路还长。",
+          "t_start": 4.35,
+          "t_end": 6.15,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "各位，后会有期。",
+          "t_start": 6.15,
+          "t_end": 8.05,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        }
+      ]
+    },
+    "shot4": {
+      "duration": 5.8,
+      "bg_kind": "hall_exit",
+      "bg_seed": 7,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1820,
+          "y": 1300,
+          "zoom": 0.75,
+          "ease": "linear"
+        },
+        {
+          "t": 3.4,
+          "x": 1840,
+          "y": 1300,
+          "zoom": 0.75,
+          "ease": "ease_in_out"
+        },
+        {
+          "t": 5.8,
+          "x": 1840,
+          "y": 1300,
+          "zoom": 0.75,
+          "ease": "linear"
+        }
+      ],
+      "characters": [
+        {
+          "id": "master",
+          "color": [
+            24,
+            92,
+            64,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_master",
+              "ground_dy": -140
+            },
+            {
+              "t": 2.7,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_master",
+              "ground_dy": -140,
+              "pose_override": {
+                "torso": 10,
+                "head": 12
+              }
+            },
+            {
+              "t": 5.8,
+              "x": 1150,
+              "facing": 1,
+              "pose": "seated_master",
+              "ground_dy": -140,
+              "pose_override": {
+                "torso": 12,
+                "head": 16
+              }
+            }
+          ],
+          "beard": true,
+          "scale": 1.08,
+          "has_weapon": false
+        },
+        {
+          "id": "zhao",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": 1,
+              "pose": "hand_on_hilt"
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 140
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0.0,
+              "x": 1680.0,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 0.42,
+              "x": 1778.8,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 0.975,
+              "has_weapon": true
+            },
+            {
+              "t": 0.84,
+              "x": 1877.6,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 0.951,
+              "has_weapon": true
+            },
+            {
+              "t": 1.26,
+              "x": 1976.5,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 0.926,
+              "has_weapon": true
+            },
+            {
+              "t": 1.68,
+              "x": 2075.3,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 0.901,
+              "has_weapon": true
+            },
+            {
+              "t": 2.1,
+              "x": 2174.1,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 0.876,
+              "has_weapon": true
+            },
+            {
+              "t": 2.52,
+              "x": 2272.9,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 0.852,
+              "has_weapon": true
+            },
+            {
+              "t": 2.94,
+              "x": 2371.8,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 0.827,
+              "has_weapon": true
+            },
+            {
+              "t": 3.36,
+              "x": 2470.6,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 0.802,
+              "has_weapon": true
+            },
+            {
+              "t": 3.4,
+              "x": 2480,
+              "facing": 1,
+              "pose": "carry_stand",
+              "ease": "linear",
+              "scale": 0.8,
+              "has_weapon": true
+            },
+            {
+              "t": 5.8,
+              "x": 2480,
+              "facing": 1,
+              "pose": "carry_stand",
+              "scale": 0.8,
+              "has_weapon": true
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "broken_spear",
+          "has_weapon": true
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "master",
+          "text": "孩子，活下去……别回头。",
+          "t_start": 2.7,
+          "t_end": 5.75,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            24,
+            92,
+            64,
+            245
+          ],
+          "dx": 140
+        }
+      ]
+    },
+    "shot5": {
+      "duration": 7.6,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1520,
+          "y": 1300,
+          "zoom": 0.75,
+          "ease": "linear"
+        },
+        {
+          "t": 6.8,
+          "x": 1960,
+          "y": 1300,
+          "zoom": 0.75,
+          "ease": "linear"
+        },
+        {
+          "t": 7.6,
+          "x": 1980,
+          "y": 1290,
+          "zoom": 0.78,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0.0,
+              "x": 1280.0,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 0.45,
+              "x": 1332.9,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 0.9,
+              "x": 1385.9,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 1.35,
+              "x": 1438.8,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 1.8,
+              "x": 1491.8,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 2.25,
+              "x": 1544.7,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 2.7,
+              "x": 1597.6,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 3.15,
+              "x": 1650.6,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 3.6,
+              "x": 1703.5,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 4.05,
+              "x": 1756.5,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 4.5,
+              "x": 1809.4,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 4.95,
+              "x": 1862.4,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 5.4,
+              "x": 1915.3,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 5.85,
+              "x": 1968.2,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 6.3,
+              "x": 2021.2,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 6.75,
+              "x": 2074.1,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 6.8,
+              "x": 2080,
+              "facing": 1,
+              "pose": "carry_stand",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 7.05,
+              "x": 2110,
+              "facing": 1,
+              "pose": "carry_stand",
+              "ease": "ease_out",
+              "has_weapon": true
+            },
+            {
+              "t": 7.6,
+              "x": 2110,
+              "facing": 1,
+              "pose": "carry_stand",
+              "has_weapon": true,
+              "pose_override": {
+                "head": -6,
+                "torso": 2
+              }
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "broken_spear",
+          "has_weapon": true
+        }
+      ],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1150,
+          "vx": -26,
+          "vy": 30,
+          "sway": 20,
+          "spin": 36,
+          "phase": 0
+        },
+        {
+          "x": 1840,
+          "y": 1050,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 2
+        },
+        {
+          "x": 2250,
+          "y": 1200,
+          "vx": -28,
+          "vy": 32,
+          "sway": 22,
+          "spin": 40,
+          "phase": 4
+        }
+      ],
+      "emotions": [
+        {
+          "kind": "!",
+          "target": "shen",
+          "t_start": 7.0,
+          "t_end": 7.6,
+          "dx": 30,
+          "dy": -70
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "逐出师门第一天：没钱、没枪、没饭。",
+          "t_start": 0.4,
+          "t_end": 3.6,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "江湖，我来了——先找个地方蹭饭。",
+          "t_start": 3.6,
+          "t_end": 6.95,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        }
+      ]
+    }
+  },
+  "keyframes": []
+}

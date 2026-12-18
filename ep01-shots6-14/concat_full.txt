@@ -1,0 +1,2 @@
+file '/home/hatch/workspace/goals/goal-4/files/火柴人江湖_第1集_前5镜_逐出师门.mp4'
+file '/home/hatch/workspace/goals/goal-4/files/火柴人江湖_第1集_镜6-14_劫道打斗.mp4'

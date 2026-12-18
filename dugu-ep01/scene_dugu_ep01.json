@@ -1,0 +1,1358 @@
+{
+  "fps": 30,
+  "scenes": {
+    "shot1": {
+      "duration": 3.0,
+      "bg_kind": "huashan",
+      "bg_seed": 17,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1720,
+          "y": 1290,
+          "zoom": 0.76,
+          "ease": "linear"
+        },
+        {
+          "t": 3.0,
+          "x": 1720,
+          "y": 1280,
+          "zoom": 0.8,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1380,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 18,
+                "r_farm": 26,
+                "weapon_ang": 24
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "katana",
+          "has_weapon": true,
+          "weapon_len": 172,
+          "weapon_glow": [
+            60,
+            200,
+            220,
+            140
+          ]
+        },
+        {
+          "id": "opp",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 24,
+                "r_farm": 34,
+                "weapon_ang": 30
+              },
+              "ground_dy": -38,
+              "scale": 0.92
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 172,
+          "has_weapon": true,
+          "weapon_glow": [
+            190,
+            200,
+            215,
+            120
+          ]
+        }
+      ],
+      "props": [],
+      "dialogues": [
+        {
+          "style": "caption",
+          "position": "top_title",
+          "text": "破剑式，能破华山快剑？",
+          "t_start": 0.15,
+          "t_end": 2.9,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        }
+      ],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1080,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 1
+        },
+        {
+          "x": 2100,
+          "y": 1000,
+          "vx": -18,
+          "vy": 22,
+          "sway": 14,
+          "spin": 26,
+          "phase": 3
+        }
+      ]
+    },
+    "shot2": {
+      "duration": 3.0,
+      "bg_kind": "huashan",
+      "bg_seed": 17,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1720,
+          "y": 1280,
+          "zoom": 0.8,
+          "ease": "linear"
+        },
+        {
+          "t": 3.0,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1380,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 18,
+                "r_farm": 26,
+                "weapon_ang": 24
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 3.0,
+              "x": 1420,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "katana",
+          "has_weapon": true,
+          "weapon_len": 172,
+          "weapon_glow": [
+            60,
+            200,
+            220,
+            140
+          ]
+        },
+        {
+          "id": "opp",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 24,
+                "r_farm": 34,
+                "weapon_ang": 30
+              },
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 1.2,
+              "x": 2040,
+              "facing": -1,
+              "pose": "spear_guard",
+              "ease": "ease_out",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 3.0,
+              "x": 2040,
+              "facing": -1,
+              "pose": "spear_guard",
+              "ground_dy": -38,
+              "scale": 0.92
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 172,
+          "has_weapon": true,
+          "weapon_glow": [
+            190,
+            200,
+            215,
+            120
+          ]
+        }
+      ],
+      "props": [],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "opp",
+          "text": "华山剑宗，请赐教。",
+          "t_start": 0.2,
+          "t_end": 1.55,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            35,
+            52,
+            110,
+            245
+          ],
+          "dx": -40
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "独孤九剑，只攻不守。",
+          "t_start": 1.6,
+          "t_end": 2.95,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        }
+      ],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1080,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 1
+        },
+        {
+          "x": 2100,
+          "y": 1000,
+          "vx": -18,
+          "vy": 22,
+          "sway": 14,
+          "spin": 26,
+          "phase": 3
+        }
+      ]
+    },
+    "fight_start": {
+      "duration": 0.1,
+      "bg_kind": "huashan",
+      "bg_seed": 17,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 0.1,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1420,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "katana",
+          "has_weapon": true,
+          "weapon_len": 172,
+          "weapon_glow": [
+            60,
+            200,
+            220,
+            140
+          ]
+        },
+        {
+          "id": "opp",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2040,
+              "facing": -1,
+              "pose": "spear_guard",
+              "ground_dy": -38,
+              "scale": 0.92
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 172,
+          "has_weapon": true,
+          "weapon_glow": [
+            190,
+            200,
+            215,
+            120
+          ]
+        }
+      ],
+      "props": [],
+      "dialogues": [],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1080,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 1
+        },
+        {
+          "x": 2100,
+          "y": 1000,
+          "vx": -18,
+          "vy": 22,
+          "sway": 14,
+          "spin": 26,
+          "phase": 3
+        }
+      ]
+    },
+    "fight_end": {
+      "duration": 0.1,
+      "bg_kind": "huashan",
+      "bg_seed": 17,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 0.1,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1720,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 84
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "katana",
+          "has_weapon": true,
+          "weapon_len": 172,
+          "weapon_glow": [
+            60,
+            200,
+            220,
+            140
+          ]
+        },
+        {
+          "id": "opp",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false,
+              "ground_dy": -38,
+              "scale": 0.92
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 172,
+          "has_weapon": false,
+          "weapon_glow": [
+            190,
+            200,
+            215,
+            120
+          ]
+        }
+      ],
+      "props": [
+        {
+          "kind": "dadao_ground",
+          "x": 2380,
+          "y": 1642,
+          "angle": 72
+        }
+      ],
+      "dialogues": [],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1080,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 1
+        },
+        {
+          "x": 2100,
+          "y": 1000,
+          "vx": -18,
+          "vy": 22,
+          "sway": 14,
+          "spin": 26,
+          "phase": 3
+        }
+      ]
+    },
+    "fight": {
+      "duration": 18.0,
+      "bg_kind": "huashan",
+      "bg_seed": 17,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 18.0,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1420,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 1.2,
+              "x": 1400,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "torso": -14,
+                "head": -10,
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ease": "dash",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 2.4,
+              "x": 1440,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "torso": 22,
+                "head": 18,
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ease": "dash",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 3.6,
+              "x": 1380,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "torso": -10,
+                "head": -6,
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ease": "dash",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 5.5,
+              "x": 1320,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "torso": -16,
+                "head": -12,
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ease": "ease_out",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 7.5,
+              "x": 1280,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "torso": 18,
+                "head": 14,
+                "r_uarm": 14,
+                "r_farm": 20,
+                "weapon_ang": 18
+              },
+              "ease": "dash",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 9.5,
+              "x": 1300,
+              "facing": 1,
+              "pose": "iai_still",
+              "ease": "ease_in_out",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 11.0,
+              "x": 1300,
+              "facing": 1,
+              "pose": "iai_still",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 12.0,
+              "x": 1520,
+              "facing": 1,
+              "pose": "dash_forward",
+              "ease": "dash",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 13.2,
+              "x": 1680,
+              "facing": 1,
+              "pose": "slash_follow",
+              "ease": "dash",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 14.5,
+              "x": 1720,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 84
+              },
+              "ease": "ease_out",
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 18.0,
+              "x": 1720,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 84
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "katana",
+          "has_weapon": true,
+          "weapon_len": 172,
+          "weapon_glow": [
+            60,
+            200,
+            220,
+            140
+          ]
+        },
+        {
+          "id": "opp",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2040,
+              "facing": -1,
+              "pose": "spear_guard",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 0.8,
+              "x": 1960,
+              "facing": -1,
+              "pose": "slash_windup",
+              "ease": "ease_in",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 1.2,
+              "x": 1880,
+              "facing": -1,
+              "pose": "slash_sweep",
+              "ease": "dash",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 2.0,
+              "x": 1840,
+              "facing": -1,
+              "pose": "slash_windup",
+              "ease": "ease_in",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 2.4,
+              "x": 1760,
+              "facing": -1,
+              "pose": "slash_follow",
+              "ease": "dash",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 3.2,
+              "x": 1720,
+              "facing": -1,
+              "pose": "slash_windup",
+              "ease": "ease_in",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 3.6,
+              "x": 1640,
+              "facing": -1,
+              "pose": "slash_sweep",
+              "ease": "dash",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 5.0,
+              "x": 1580,
+              "facing": -1,
+              "pose": "slash_windup",
+              "ease": "ease_in",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 5.5,
+              "x": 1500,
+              "facing": -1,
+              "pose": "slash_follow",
+              "ease": "dash",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 7.0,
+              "x": 1460,
+              "facing": -1,
+              "pose": "slash_windup",
+              "ease": "ease_in",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 7.5,
+              "x": 1380,
+              "facing": -1,
+              "pose": "slash_sweep",
+              "ease": "dash",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 9.5,
+              "x": 1420,
+              "facing": -1,
+              "pose": "slash_windup",
+              "ease": "ease_in_out",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 11.0,
+              "x": 1420,
+              "facing": -1,
+              "pose": "slash_windup",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 12.6,
+              "x": 1560,
+              "facing": -1,
+              "pose": "knockback_stumble",
+              "has_weapon": false,
+              "ease": "dash",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 14.0,
+              "x": 1960,
+              "facing": -1,
+              "pose": "knockback_stumble",
+              "has_weapon": false,
+              "ease": "ease_out",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 15.0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false,
+              "ease": "ease_out",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 18.0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false,
+              "ground_dy": -38,
+              "scale": 0.92
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 172,
+          "has_weapon": true,
+          "weapon_glow": [
+            190,
+            200,
+            215,
+            120
+          ]
+        }
+      ],
+      "props": [
+        {
+          "kind": "dadao_ground",
+          "x": 2380,
+          "y": 1642,
+          "angle": 72,
+          "t_start": 13.4,
+          "t_end": 18.0
+        }
+      ],
+      "dialogues": [],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1080,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 1
+        },
+        {
+          "x": 2100,
+          "y": 1000,
+          "vx": -18,
+          "vy": 22,
+          "sway": 14,
+          "spin": 26,
+          "phase": 3
+        }
+      ],
+      "emotions": [
+        {
+          "kind": "glint",
+          "target": "shen",
+          "t_start": 10.6,
+          "t_end": 11.6,
+          "dx": 30,
+          "dy": -64
+        },
+        {
+          "kind": "!",
+          "target": "opp",
+          "t_start": 12.4,
+          "t_end": 13.6,
+          "dx": 26,
+          "dy": -70
+        }
+      ]
+    },
+    "shot4": {
+      "duration": 4.0,
+      "bg_kind": "huashan",
+      "bg_seed": 17,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1730,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 4.0,
+          "x": 1760,
+          "y": 1280,
+          "zoom": 0.8,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1720,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 84
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 1.2,
+              "x": 1680,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "ease_in_out",
+              "pose_override": {
+                "r_uarm": 18,
+                "r_farm": 26,
+                "weapon_ang": 24
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            },
+            {
+              "t": 4.0,
+              "x": 1680,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 18,
+                "r_farm": 26,
+                "weapon_ang": 24
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "katana",
+          "has_weapon": true,
+          "weapon_len": 172,
+          "weapon_glow": [
+            60,
+            200,
+            220,
+            140
+          ]
+        },
+        {
+          "id": "opp",
+          "color": [
+            35,
+            52,
+            110,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false,
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 1.6,
+              "x": 2100,
+              "facing": -1,
+              "pose": "salute",
+              "has_weapon": false,
+              "ease": "ease_in_out",
+              "ground_dy": -38,
+              "scale": 0.92
+            },
+            {
+              "t": 4.0,
+              "x": 2100,
+              "facing": -1,
+              "pose": "salute",
+              "has_weapon": false,
+              "ground_dy": -38,
+              "scale": 0.92
+            }
+          ],
+          "topknot": true,
+          "weapon_type": "katana",
+          "weapon_len": 172,
+          "has_weapon": false,
+          "weapon_glow": [
+            190,
+            200,
+            215,
+            120
+          ]
+        }
+      ],
+      "props": [
+        {
+          "kind": "dadao_ground",
+          "x": 2380,
+          "y": 1642,
+          "angle": 72
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "剑越快，破绽越急。",
+          "t_start": 0.5,
+          "t_end": 2.6,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "opp",
+          "text": "……服了。",
+          "t_start": 2.8,
+          "t_end": 3.9,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            35,
+            52,
+            110,
+            245
+          ],
+          "dx": -30
+        }
+      ],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1080,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 1
+        },
+        {
+          "x": 2100,
+          "y": 1000,
+          "vx": -18,
+          "vy": 22,
+          "sway": 14,
+          "spin": 26,
+          "phase": 3
+        }
+      ]
+    },
+    "shot5": {
+      "duration": 2.0,
+      "bg_kind": "huashan",
+      "bg_seed": 17,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1700,
+          "y": 1280,
+          "zoom": 0.8,
+          "ease": "linear"
+        },
+        {
+          "t": 2.0,
+          "x": 1700,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1500,
+              "facing": 1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "r_uarm": 18,
+                "r_farm": 26,
+                "weapon_ang": 24
+              },
+              "ground_dy": 52,
+              "scale": 1.07
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "katana",
+          "has_weapon": true,
+          "weapon_len": 172,
+          "weapon_glow": [
+            60,
+            200,
+            220,
+            140
+          ]
+        }
+      ],
+      "props": [],
+      "dialogues": [
+        {
+          "style": "caption",
+          "position": "top_title",
+          "text": "《独孤九剑 · 挑战各大门派》",
+          "t_start": 0.05,
+          "t_end": 2.0,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        },
+        {
+          "style": "caption",
+          "position": "bottom",
+          "text": "已破 1 派 · 下一派：少林",
+          "t_start": 0.3,
+          "t_end": 2.0,
+          "fade_in": 0.2,
+          "fade_out": 0.25,
+          "subtext": "破掌式，能破金刚掌？"
+        }
+      ],
+      "leaves": [
+        {
+          "x": 1500,
+          "y": 1080,
+          "vx": -22,
+          "vy": 26,
+          "sway": 16,
+          "spin": 30,
+          "phase": 1
+        },
+        {
+          "x": 2100,
+          "y": 1000,
+          "vx": -18,
+          "vy": 22,
+          "sway": 14,
+          "spin": 26,
+          "phase": 3
+        }
+      ]
+    }
+  },
+  "keyframes": []
+}

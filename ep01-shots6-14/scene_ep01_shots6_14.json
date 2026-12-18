@@ -1,0 +1,3041 @@
+{
+  "fps": 30,
+  "scenes": {
+    "shot6": {
+      "duration": 5.2,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1950,
+          "y": 1300,
+          "zoom": 0.76,
+          "ease": "linear"
+        },
+        {
+          "t": 5.2,
+          "x": 1980,
+          "y": 1290,
+          "zoom": 0.8,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1650,
+              "facing": 1,
+              "pose": "old_hunch"
+            },
+            {
+              "t": 2.4,
+              "x": 1640,
+              "facing": 1,
+              "pose": "old_hunch",
+              "pose_override": {
+                "torso": 36,
+                "head": 40
+              }
+            },
+            {
+              "t": 5.2,
+              "x": 1640,
+              "facing": 1,
+              "pose": "old_hunch",
+              "pose_override": {
+                "torso": 34,
+                "head": 38
+              }
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "b1",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1880,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "chief",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "point_taunt"
+            },
+            {
+              "t": 2.2,
+              "x": 2080,
+              "facing": -1,
+              "pose": "point_taunt"
+            },
+            {
+              "t": 5.2,
+              "x": 2080,
+              "facing": -1,
+              "pose": "boss_idle"
+            }
+          ],
+          "crimson_sash": true,
+          "scale": 1.08,
+          "weapon_type": "dadao",
+          "weapon_len": 172
+        },
+        {
+          "id": "b2",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2320,
+              "facing": -1,
+              "pose": "hand_on_hilt"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "b3",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2500,
+              "facing": -1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "torso": -4
+              }
+            }
+          ],
+          "scale": 0.94,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "chief",
+          "text": "老东西，买路钱！",
+          "t_start": 0.4,
+          "t_end": 2.25,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            176,
+            36,
+            44,
+            245
+          ],
+          "dx": -40
+        },
+        {
+          "style": "bubble",
+          "speaker": "old",
+          "text": "好汉，这是给孙子抓药的钱啊……",
+          "t_start": 2.45,
+          "t_end": 5.15,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            122,
+            96,
+            72,
+            245
+          ],
+          "dx": 0
+        }
+      ],
+      "emotions": [],
+      "leaves": [
+        {
+          "x": 1600,
+          "y": 1100,
+          "vx": -24,
+          "vy": 28,
+          "sway": 18,
+          "spin": 34,
+          "phase": 1
+        },
+        {
+          "x": 2150,
+          "y": 1020,
+          "vx": -20,
+          "vy": 24,
+          "sway": 15,
+          "spin": 28,
+          "phase": 3
+        }
+      ]
+    },
+    "shot7": {
+      "duration": 12.2,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1900,
+          "y": 1300,
+          "zoom": 0.76,
+          "ease": "linear"
+        },
+        {
+          "t": 12.2,
+          "x": 1860,
+          "y": 1290,
+          "zoom": 0.8,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1640,
+              "facing": 1,
+              "pose": "old_hunch"
+            },
+            {
+              "t": 12.2,
+              "x": 1600,
+              "facing": -1,
+              "pose": "old_hunch"
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0.0,
+              "x": 1180.0,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 0.45,
+              "x": 1240.0,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 0.9,
+              "x": 1300.0,
+              "facing": 1,
+              "pose": "carry_walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 1.35,
+              "x": 1360.0,
+              "facing": 1,
+              "pose": "carry_walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 1.8,
+              "x": 1420,
+              "facing": 1,
+              "pose": "carry_stand",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": true
+            },
+            {
+              "t": 2.6,
+              "x": 1420,
+              "facing": 1,
+              "pose": "carry_stand",
+              "has_weapon": true
+            },
+            {
+              "t": 4.9,
+              "x": 1420,
+              "facing": 1,
+              "pose": "carry_stand",
+              "has_weapon": true
+            },
+            {
+              "t": 5.6,
+              "x": 1400,
+              "facing": 1,
+              "pose": "insert_bend",
+              "has_weapon": true,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 6.3,
+              "x": 1400,
+              "facing": 1,
+              "pose": "insert_bend",
+              "has_weapon": false
+            },
+            {
+              "t": 7.0,
+              "x": 1430,
+              "facing": 1,
+              "pose": "stand_calm",
+              "has_weapon": false,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 9.4,
+              "x": 1430,
+              "facing": 1,
+              "pose": "stand_calm",
+              "has_weapon": false
+            },
+            {
+              "t": 10.0,
+              "x": 1440,
+              "facing": 1,
+              "pose": "branch_point",
+              "has_weapon": true,
+              "ease": "ease_out"
+            },
+            {
+              "t": 12.2,
+              "x": 1440,
+              "facing": 1,
+              "pose": "branch_point",
+              "has_weapon": true
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": true,
+          "weapon_len": 274
+        },
+        {
+          "id": "b1",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1880,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "chief",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "boss_idle"
+            },
+            {
+              "t": 5.0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "boss_idle"
+            },
+            {
+              "t": 5.6,
+              "x": 2080,
+              "facing": -1,
+              "pose": "laugh_back",
+              "ease": "ease_out"
+            },
+            {
+              "t": 7.2,
+              "x": 2080,
+              "facing": -1,
+              "pose": "laugh_back",
+              "pose_override": {
+                "torso": -18,
+                "head": -26
+              }
+            },
+            {
+              "t": 8.6,
+              "x": 2080,
+              "facing": -1,
+              "pose": "laugh_back"
+            },
+            {
+              "t": 9.4,
+              "x": 2080,
+              "facing": -1,
+              "pose": "point_taunt",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 12.2,
+              "x": 2080,
+              "facing": -1,
+              "pose": "point_taunt"
+            }
+          ],
+          "crimson_sash": true,
+          "scale": 1.08,
+          "weapon_type": "dadao",
+          "weapon_len": 172
+        },
+        {
+          "id": "b2",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2320,
+              "facing": -1,
+              "pose": "hand_on_hilt"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "b3",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2500,
+              "facing": -1,
+              "pose": "stand_calm",
+              "pose_override": {
+                "torso": -4
+              }
+            }
+          ],
+          "scale": 0.94,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        },
+        {
+          "kind": "broken_spear_stuck",
+          "x": 1260,
+          "t_start": 6.3,
+          "t_end": 12.2
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "几位，抢老人的药钱，",
+          "t_start": 0.5,
+          "t_end": 2.7,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "传出去不怕同行笑话？",
+          "t_start": 2.7,
+          "t_end": 4.9,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "chief",
+          "text": "哈哈哈，一个被逐出师门的废物，",
+          "t_start": 5.1,
+          "t_end": 7.4,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            176,
+            36,
+            44,
+            245
+          ],
+          "dx": -60
+        },
+        {
+          "style": "bubble",
+          "speaker": "chief",
+          "text": "也敢管黑风寨的事？",
+          "t_start": 7.4,
+          "t_end": 9.35,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            176,
+            36,
+            44,
+            245
+          ],
+          "dx": -60
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "废物不废物，试试不就知道了。",
+          "t_start": 9.55,
+          "t_end": 12.15,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        }
+      ],
+      "emotions": [],
+      "leaves": [
+        {
+          "x": 1600,
+          "y": 1100,
+          "vx": -24,
+          "vy": 28,
+          "sway": 18,
+          "spin": 34,
+          "phase": 1
+        },
+        {
+          "x": 2150,
+          "y": 1020,
+          "vx": -20,
+          "vy": 24,
+          "sway": 15,
+          "spin": 28,
+          "phase": 3
+        }
+      ]
+    },
+    "shot8": {
+      "duration": 2.2,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1900,
+          "y": 1290,
+          "zoom": 0.8,
+          "ease": "linear"
+        },
+        {
+          "t": 2.2,
+          "x": 2000,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1600,
+              "facing": -1,
+              "pose": "old_hunch"
+            },
+            {
+              "t": 1.6,
+              "x": 1420,
+              "facing": -1,
+              "pose": "old_hunch",
+              "ease": "ease_out"
+            },
+            {
+              "t": 2.2,
+              "x": 1420,
+              "facing": -1,
+              "pose": "old_hunch"
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1440,
+              "facing": 1,
+              "pose": "branch_point"
+            },
+            {
+              "t": 1.2,
+              "x": 1560,
+              "facing": 1,
+              "pose": "spear_guard",
+              "ease": "ease_out"
+            },
+            {
+              "t": 1.8,
+              "x": 1600,
+              "facing": 1,
+              "pose": "spear_guard",
+              "ease": "dash"
+            },
+            {
+              "t": 2.2,
+              "x": 1600,
+              "facing": 1,
+              "pose": "spear_guard"
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": true,
+          "weapon_len": 274
+        },
+        {
+          "id": "b1",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1880,
+              "facing": -1,
+              "pose": "stand_calm"
+            },
+            {
+              "t": 1.2,
+              "x": 1900,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "ease": "ease_in"
+            },
+            {
+              "t": 1.8,
+              "x": 1920,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "ease": "dash"
+            },
+            {
+              "t": 2.2,
+              "x": 1920,
+              "facing": -1,
+              "pose": "bandit_crouch_rush"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "chief",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "point_taunt"
+            },
+            {
+              "t": 1.2,
+              "x": 2180,
+              "facing": -1,
+              "pose": "chief_overhead_chop",
+              "ease": "ease_in"
+            },
+            {
+              "t": 1.8,
+              "x": 2220,
+              "facing": -1,
+              "pose": "chief_overhead_chop",
+              "ease": "dash"
+            },
+            {
+              "t": 2.2,
+              "x": 2220,
+              "facing": -1,
+              "pose": "chief_overhead_chop"
+            }
+          ],
+          "crimson_sash": true,
+          "scale": 1.08,
+          "weapon_type": "dadao",
+          "weapon_len": 172
+        },
+        {
+          "id": "b2",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2320,
+              "facing": -1,
+              "pose": "hand_on_hilt"
+            },
+            {
+              "t": 1.2,
+              "x": 2400,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "ease": "ease_in"
+            },
+            {
+              "t": 1.8,
+              "x": 2420,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "ease": "dash"
+            },
+            {
+              "t": 2.2,
+              "x": 2420,
+              "facing": -1,
+              "pose": "bandit_crouch_rush"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "b3",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2500,
+              "facing": -1,
+              "pose": "stand_calm"
+            },
+            {
+              "t": 1.2,
+              "x": 2560,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "ease": "ease_in"
+            },
+            {
+              "t": 1.8,
+              "x": 2580,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "ease": "dash"
+            },
+            {
+              "t": 2.2,
+              "x": 2580,
+              "facing": -1,
+              "pose": "bandit_crouch_rush"
+            }
+          ],
+          "scale": 0.94,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        },
+        {
+          "kind": "broken_spear_stuck",
+          "x": 1260
+        }
+      ],
+      "dialogues": [],
+      "emotions": [],
+      "leaves": [
+        {
+          "x": 1600,
+          "y": 1100,
+          "vx": -24,
+          "vy": 28,
+          "sway": 18,
+          "spin": 34,
+          "phase": 1
+        },
+        {
+          "x": 2150,
+          "y": 1020,
+          "vx": -20,
+          "vy": 24,
+          "sway": 15,
+          "spin": 28,
+          "phase": 3
+        }
+      ]
+    },
+    "shot9_start": {
+      "duration": 0.1,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 2000,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 0.1,
+          "x": 2000,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1420,
+              "facing": -1,
+              "pose": "old_hunch"
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1600,
+              "facing": 1,
+              "pose": "spear_guard"
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": true,
+          "weapon_len": 274
+        },
+        {
+          "id": "b1",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1920,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "chief",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2220,
+              "facing": -1,
+              "pose": "chief_overhead_chop"
+            }
+          ],
+          "crimson_sash": true,
+          "scale": 1.08,
+          "weapon_type": "dadao",
+          "weapon_len": 172
+        },
+        {
+          "id": "b2",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2420,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "b3",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2580,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "scale": 0.94,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        },
+        {
+          "kind": "broken_spear_stuck",
+          "x": 1260
+        }
+      ],
+      "dialogues": [],
+      "emotions": []
+    },
+    "shot9_end": {
+      "duration": 0.1,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 2000,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 0.1,
+          "x": 2000,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1420,
+              "facing": -1,
+              "pose": "old_hunch"
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1720,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 84
+              }
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": true,
+          "weapon_len": 274
+        },
+        {
+          "id": "chief",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false
+            }
+          ],
+          "crimson_sash": true,
+          "scale": 1.08,
+          "weapon_type": "dadao",
+          "has_weapon": false
+        },
+        {
+          "id": "b1",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2300,
+              "facing": -1,
+              "pose": "sprawled_back",
+              "has_weapon": false
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "b2",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2480,
+              "facing": 1,
+              "pose": "knockback_seated",
+              "has_weapon": false
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        },
+        {
+          "id": "b3",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2620,
+              "facing": -1,
+              "pose": "collapse_flat",
+              "has_weapon": false
+            }
+          ],
+          "scale": 0.94,
+          "weapon_type": "dadao",
+          "weapon_len": 160
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        },
+        {
+          "kind": "broken_spear_stuck",
+          "x": 1260
+        },
+        {
+          "kind": "dadao_ground",
+          "x": 2160,
+          "y": 1642,
+          "angle": 10
+        }
+      ],
+      "dialogues": [],
+      "emotions": []
+    },
+    "shot10": {
+      "duration": 4.6,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 2000,
+          "y": 1280,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 4.6,
+          "x": 1980,
+          "y": 1290,
+          "zoom": 0.8,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1420,
+              "facing": -1,
+              "pose": "old_hunch"
+            },
+            {
+              "t": 4.6,
+              "x": 1420,
+              "facing": 1,
+              "pose": "old_hunch"
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1720,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 84
+              }
+            },
+            {
+              "t": 1.2,
+              "x": 1720,
+              "facing": 1,
+              "pose": "branch_point",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 4.6,
+              "x": 1720,
+              "facing": 1,
+              "pose": "branch_point"
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": true,
+          "weapon_len": 274
+        },
+        {
+          "id": "chief",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2080,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false
+            },
+            {
+              "t": 1.8,
+              "x": 2120,
+              "facing": 1,
+              "pose": "bandit_crouch_rush",
+              "has_weapon": false,
+              "ease": "ease_out"
+            },
+            {
+              "t": 1.8,
+              "x": 2120.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.14,
+              "x": 2241.4,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.48,
+              "x": 2362.9,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.82,
+              "x": 2484.3,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.16,
+              "x": 2605.7,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.5,
+              "x": 2727.1,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.84,
+              "x": 2848.6,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.18,
+              "x": 2970.0,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.52,
+              "x": 3091.4,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.6,
+              "x": 3120,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            }
+          ],
+          "crimson_sash": true,
+          "scale": 1.08,
+          "weapon_type": "dadao",
+          "has_weapon": false
+        },
+        {
+          "id": "b1",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2300,
+              "facing": 1,
+              "pose": "sprawled_back",
+              "has_weapon": false
+            },
+            {
+              "t": 1.7000000000000002,
+              "x": 2360,
+              "facing": 1,
+              "pose": "bandit_crouch_rush",
+              "has_weapon": false,
+              "ease": "ease_out"
+            },
+            {
+              "t": 1.7,
+              "x": 2360.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.04,
+              "x": 2467.9,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.38,
+              "x": 2575.7,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.72,
+              "x": 2683.6,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.06,
+              "x": 2791.4,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.4,
+              "x": 2899.3,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.74,
+              "x": 3007.2,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.08,
+              "x": 3115.0,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.42,
+              "x": 3222.9,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.6,
+              "x": 3280,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "has_weapon": false
+        },
+        {
+          "id": "b2",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2480,
+              "facing": 1,
+              "pose": "knockback_seated",
+              "has_weapon": false
+            },
+            {
+              "t": 1.85,
+              "x": 2540,
+              "facing": 1,
+              "pose": "bandit_crouch_rush",
+              "has_weapon": false,
+              "ease": "ease_out"
+            },
+            {
+              "t": 1.85,
+              "x": 2540.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.19,
+              "x": 2653.7,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.53,
+              "x": 2767.5,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.87,
+              "x": 2881.2,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.21,
+              "x": 2995.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.55,
+              "x": 3108.7,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.89,
+              "x": 3222.5,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.23,
+              "x": 3336.2,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.57,
+              "x": 3450.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.6,
+              "x": 3460,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            }
+          ],
+          "scale": 0.96,
+          "weapon_type": "dadao",
+          "has_weapon": false
+        },
+        {
+          "id": "b3",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2620,
+              "facing": 1,
+              "pose": "collapse_flat",
+              "has_weapon": false
+            },
+            {
+              "t": 2.0,
+              "x": 2680,
+              "facing": 1,
+              "pose": "bandit_crouch_rush",
+              "has_weapon": false,
+              "ease": "ease_out"
+            },
+            {
+              "t": 2.0,
+              "x": 2680.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.34,
+              "x": 2800.3,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 2.68,
+              "x": 2920.6,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.02,
+              "x": 3040.9,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.36,
+              "x": 3161.2,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 3.7,
+              "x": 3281.5,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.04,
+              "x": 3401.8,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.38,
+              "x": 3522.2,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            },
+            {
+              "t": 4.6,
+              "x": 3600,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 1.0,
+              "has_weapon": false
+            }
+          ],
+          "scale": 0.94,
+          "weapon_type": "dadao",
+          "has_weapon": false
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        },
+        {
+          "kind": "broken_spear_stuck",
+          "x": 1260
+        },
+        {
+          "kind": "dadao_ground",
+          "x": 2160,
+          "y": 1642,
+          "angle": 10
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "这一招，叫『留情』。",
+          "t_start": 0.35,
+          "t_end": 2.3,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "因为我只用了三分力。",
+          "t_start": 2.3,
+          "t_end": 4.5,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        }
+      ],
+      "emotions": [],
+      "leaves": [
+        {
+          "x": 1600,
+          "y": 1100,
+          "vx": -24,
+          "vy": 28,
+          "sway": 18,
+          "spin": 34,
+          "phase": 1
+        },
+        {
+          "x": 2150,
+          "y": 1020,
+          "vx": -20,
+          "vy": 24,
+          "sway": 15,
+          "spin": 28,
+          "phase": 3
+        }
+      ]
+    },
+    "shot11": {
+      "duration": 11.9,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1750,
+          "y": 1290,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 11.9,
+          "x": 1720,
+          "y": 1280,
+          "zoom": 0.86,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1580,
+              "facing": 1,
+              "pose": "kneel_both"
+            },
+            {
+              "t": 3.0,
+              "x": 1580,
+              "facing": 1,
+              "pose": "kneel_both"
+            },
+            {
+              "t": 4.2,
+              "x": 1580,
+              "facing": 1,
+              "pose": "old_hunch",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 5.9,
+              "x": 1580,
+              "facing": 1,
+              "pose": "old_hunch"
+            },
+            {
+              "t": 8.0,
+              "x": 1580,
+              "facing": 1,
+              "pose": "old_hunch",
+              "pose_override": {
+                "torso": 22,
+                "head": 18
+              }
+            },
+            {
+              "t": 11.9,
+              "x": 1580,
+              "facing": 1,
+              "pose": "old_hunch",
+              "pose_override": {
+                "torso": 24,
+                "head": 20
+              }
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1780,
+              "facing": -1,
+              "pose": "branch_point"
+            },
+            {
+              "t": 3.0,
+              "x": 1740,
+              "facing": -1,
+              "pose": "help_bend",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 4.2,
+              "x": 1740,
+              "facing": -1,
+              "pose": "help_bend"
+            },
+            {
+              "t": 5.2,
+              "x": 1760,
+              "facing": -1,
+              "pose": "stand_calm",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 11.9,
+              "x": 1760,
+              "facing": -1,
+              "pose": "stand_calm"
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": false,
+          "weapon_len": 274
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        },
+        {
+          "kind": "broken_spear_stuck",
+          "x": 1260
+        },
+        {
+          "kind": "dadao_ground",
+          "x": 2160,
+          "y": 1642,
+          "angle": 10
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "old",
+          "text": "少侠！少侠尊姓大名？",
+          "t_start": 0.4,
+          "t_end": 2.95,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            122,
+            96,
+            72,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "无名小卒，刚被逐出师门。",
+          "t_start": 3.15,
+          "t_end": 5.7,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "old",
+          "text": "黑风寨势力大，少侠快走吧，",
+          "t_start": 5.95,
+          "t_end": 8.6,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            122,
+            96,
+            72,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "old",
+          "text": "他们寨主是橙衣快刀，杀人不眨眼！",
+          "t_start": 8.6,
+          "t_end": 11.75,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            122,
+            96,
+            72,
+            245
+          ],
+          "dx": 0
+        }
+      ],
+      "emotions": [],
+      "leaves": [
+        {
+          "x": 1600,
+          "y": 1100,
+          "vx": -24,
+          "vy": 28,
+          "sway": 18,
+          "spin": 34,
+          "phase": 1
+        },
+        {
+          "x": 2150,
+          "y": 1020,
+          "vx": -20,
+          "vy": 24,
+          "sway": 15,
+          "spin": 28,
+          "phase": 3
+        }
+      ]
+    },
+    "shot12": {
+      "duration": 5.6,
+      "bg_kind": "mountain",
+      "bg_seed": 11,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1650,
+          "y": 1290,
+          "zoom": 0.82,
+          "ease": "linear"
+        },
+        {
+          "t": 5.6,
+          "x": 1750,
+          "y": 1290,
+          "zoom": 0.8,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "old",
+          "color": [
+            122,
+            96,
+            72,
+            255
+          ],
+          "weapon_color": [
+            90,
+            70,
+            50,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1580,
+              "facing": 1,
+              "pose": "old_hunch"
+            },
+            {
+              "t": 5.6,
+              "x": 1580,
+              "facing": 1,
+              "pose": "old_hunch"
+            }
+          ],
+          "beard": true,
+          "scale": 0.92,
+          "weapon_type": "branch",
+          "weapon_len": 150
+        },
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1760,
+              "facing": -1,
+              "pose": "stand_calm"
+            },
+            {
+              "t": 1.0,
+              "x": 1500,
+              "facing": -1,
+              "pose": "walk_a",
+              "ease": "linear"
+            },
+            {
+              "t": 1.45,
+              "x": 1400,
+              "facing": -1,
+              "pose": "walk_b",
+              "ease": "linear"
+            },
+            {
+              "t": 1.9,
+              "x": 1360,
+              "facing": 1,
+              "pose": "insert_bend",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 2.5,
+              "x": 1360,
+              "facing": 1,
+              "pose": "insert_bend"
+            },
+            {
+              "t": 3.1,
+              "x": 1400,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 4.6,
+              "x": 1400,
+              "facing": 1,
+              "pose": "stand_calm"
+            },
+            {
+              "t": 4.6,
+              "x": 1400.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 4.94,
+              "x": 1529.2,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 5.28,
+              "x": 1658.4,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 1.0
+            },
+            {
+              "t": 5.6,
+              "x": 1780,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 1.0
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": false
+        }
+      ],
+      "props": [
+        {
+          "kind": "basket",
+          "x": 1340
+        },
+        {
+          "kind": "broken_spear_stuck",
+          "x": 1260,
+          "t_start": 0,
+          "t_end": 5.6
+        }
+      ],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "橙衣快刀……正好，",
+          "t_start": 0.7,
+          "t_end": 2.6,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "我缺一把枪，也缺一个说法。",
+          "t_start": 2.6,
+          "t_end": 4.85,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ],
+          "dx": 0
+        }
+      ],
+      "emotions": [],
+      "leaves": [
+        {
+          "x": 1600,
+          "y": 1100,
+          "vx": -24,
+          "vy": 28,
+          "sway": 18,
+          "spin": 34,
+          "phase": 1
+        },
+        {
+          "x": 2150,
+          "y": 1020,
+          "vx": -20,
+          "vy": 24,
+          "sway": 15,
+          "spin": 28,
+          "phase": 3
+        }
+      ]
+    },
+    "shot13": {
+      "duration": 8.2,
+      "bg_kind": "fortress",
+      "bg_seed": 13,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 2050,
+          "y": 1280,
+          "zoom": 0.78,
+          "ease": "linear"
+        },
+        {
+          "t": 8.2,
+          "x": 2120,
+          "y": 1270,
+          "zoom": 0.84,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0.0,
+              "x": 1180.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.78
+            },
+            {
+              "t": 0.45,
+              "x": 1267.5,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 0.772
+            },
+            {
+              "t": 0.9,
+              "x": 1355.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.765
+            },
+            {
+              "t": 1.35,
+              "x": 1442.5,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 0.758
+            },
+            {
+              "t": 1.8,
+              "x": 1530.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.75
+            },
+            {
+              "t": 2.25,
+              "x": 1617.5,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 0.742
+            },
+            {
+              "t": 2.7,
+              "x": 1705.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.735
+            },
+            {
+              "t": 3.15,
+              "x": 1792.5,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 0.727
+            },
+            {
+              "t": 3.6,
+              "x": 1880,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 0.72
+            },
+            {
+              "t": 8.2,
+              "x": 1880,
+              "facing": 1,
+              "pose": "stand_calm",
+              "scale": 0.72
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": false
+        },
+        {
+          "id": "chief",
+          "color": [
+            26,
+            26,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0.4,
+              "x": 1050.0,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.9,
+              "has_weapon": false
+            },
+            {
+              "t": 0.74,
+              "x": 1204.5,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 0.903,
+              "has_weapon": false
+            },
+            {
+              "t": 1.08,
+              "x": 1359.1,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.906,
+              "has_weapon": false
+            },
+            {
+              "t": 1.42,
+              "x": 1513.6,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 0.909,
+              "has_weapon": false
+            },
+            {
+              "t": 1.76,
+              "x": 1668.2,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.912,
+              "has_weapon": false
+            },
+            {
+              "t": 2.1,
+              "x": 1822.7,
+              "facing": 1,
+              "pose": "walk_b",
+              "ease": "linear",
+              "scale": 0.915,
+              "has_weapon": false
+            },
+            {
+              "t": 2.44,
+              "x": 1977.3,
+              "facing": 1,
+              "pose": "walk_a",
+              "ease": "linear",
+              "scale": 0.919,
+              "has_weapon": false
+            },
+            {
+              "t": 2.6,
+              "x": 2050,
+              "facing": 1,
+              "pose": "stand_calm",
+              "ease": "linear",
+              "scale": 0.92,
+              "has_weapon": false
+            },
+            {
+              "t": 3.1,
+              "x": 2080,
+              "facing": 1,
+              "pose": "kneel_both",
+              "scale": 0.92,
+              "has_weapon": false,
+              "ease": "ease_in_out"
+            },
+            {
+              "t": 8.2,
+              "x": 2080,
+              "facing": 1,
+              "pose": "kneel_both",
+              "scale": 0.92,
+              "has_weapon": false
+            }
+          ],
+          "crimson_sash": true,
+          "weapon_type": "dadao",
+          "has_weapon": false
+        },
+        {
+          "id": "boss",
+          "color": [
+            232,
+            116,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 4.4,
+              "x": 2335,
+              "facing": -1,
+              "pose": "boss_idle",
+              "hold_before": false
+            },
+            {
+              "t": 8.2,
+              "x": 2335,
+              "facing": -1,
+              "pose": "boss_idle"
+            }
+          ],
+          "scale": 1.05,
+          "weapon_type": "katana",
+          "weapon_len": 170,
+          "weapon_glow": [
+            255,
+            150,
+            60,
+            160
+          ]
+        }
+      ],
+      "props": [],
+      "dialogues": [
+        {
+          "style": "bubble",
+          "speaker": "chief",
+          "text": "寨主，就是那小子！",
+          "t_start": 0.5,
+          "t_end": 2.3,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            176,
+            36,
+            44,
+            245
+          ],
+          "dx": 60
+        },
+        {
+          "style": "bubble",
+          "speaker": "chief",
+          "text": "他说……他说要来讨个说法！",
+          "t_start": 2.3,
+          "t_end": 4.35,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            176,
+            36,
+            44,
+            245
+          ],
+          "dx": 60
+        },
+        {
+          "style": "caption",
+          "position": "bottom",
+          "text": "江湖第一课：麻烦，躲是躲不掉的。",
+          "t_start": 4.7,
+          "t_end": 8.1,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        }
+      ],
+      "emotions": [
+        {
+          "kind": "aura",
+          "target": "boss",
+          "t_start": 4.4,
+          "t_end": 8.2,
+          "dx": 0,
+          "dy": -80
+        }
+      ]
+    },
+    "shot14": {
+      "duration": 3.0,
+      "bg_kind": "fortress",
+      "bg_seed": 13,
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 2120,
+          "y": 1270,
+          "zoom": 0.84,
+          "ease": "linear"
+        },
+        {
+          "t": 3.0,
+          "x": 2120,
+          "y": 1270,
+          "zoom": 0.86,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "id": "shen",
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1880,
+              "facing": 1,
+              "pose": "stand_calm",
+              "scale": 0.72
+            }
+          ],
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "weapon_type": "branch",
+          "has_weapon": false
+        },
+        {
+          "id": "boss",
+          "color": [
+            232,
+            116,
+            28,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2335,
+              "facing": -1,
+              "pose": "boss_idle"
+            }
+          ],
+          "scale": 1.05,
+          "weapon_type": "katana",
+          "weapon_len": 170,
+          "weapon_glow": [
+            255,
+            150,
+            60,
+            160
+          ]
+        }
+      ],
+      "props": [],
+      "dialogues": [
+        {
+          "style": "caption",
+          "position": "top_title",
+          "text": "《火柴人江湖》",
+          "t_start": 0.1,
+          "t_end": 3.0,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        },
+        {
+          "style": "caption",
+          "position": "bottom",
+          "text": "第二集 · 夜闯黑风寨",
+          "t_start": 0.4,
+          "t_end": 3.0,
+          "fade_in": 0.2,
+          "fade_out": 0.25,
+          "subtext": "— 敬请期待 —"
+        }
+      ]
+    }
+  },
+  "keyframes": []
+}

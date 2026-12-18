@@ -1,0 +1,5 @@
+file '/home/hatch/workspace/goals/goal-4/dugu-ep01/shot1.mp4'
+file '/home/hatch/workspace/goals/goal-4/dugu-ep01/shot2.mp4'
+file '/home/hatch/workspace/goals/goal-4/dugu-ep01/fight_norm.mp4'
+file '/home/hatch/workspace/goals/goal-4/dugu-ep01/shot4.mp4'
+file '/home/hatch/workspace/goals/goal-4/dugu-ep01/shot5.mp4'

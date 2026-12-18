@@ -1,0 +1,894 @@
+{
+  "fps": 30,
+  "bg_note": "notebook paper + ink bamboo grove, seed 42, camera x=1720 y=1300 zoom=0.74",
+  "scenes": {
+    "shot1_start": {
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1720,
+          "y": 1300,
+          "zoom": 0.74
+        }
+      ],
+      "characters": [
+        {
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            26,
+            255
+          ],
+          "weapon_type": "branch",
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "id": "shen",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1230,
+              "facing": 1,
+              "pose": "spear_guard"
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b1",
+          "scale": 0.96,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1760,
+              "facing": -1,
+              "pose": "bandit_crouch_rush"
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b2",
+          "scale": 0.94,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1955,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "pose_override": {
+                "torso": 34
+              }
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b3",
+          "scale": 0.97,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2140,
+              "facing": -1,
+              "pose": "bandit_crouch_rush"
+            }
+          ]
+        },
+        {
+          "color": [
+            18,
+            18,
+            20,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            24,
+            255
+          ],
+          "weapon_type": "dadao",
+          "scale": 1.08,
+          "crimson_sash": true,
+          "id": "chief",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2320,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "pose_override": {
+                "weapon_ang": 160
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "shot2_start": {
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1720,
+          "y": 1300,
+          "zoom": 0.74
+        }
+      ],
+      "characters": [
+        {
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            26,
+            255
+          ],
+          "weapon_type": "branch",
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "id": "shen",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1300,
+              "facing": 1,
+              "pose": "spear_coil"
+            }
+          ]
+        },
+        {
+          "color": [
+            18,
+            18,
+            20,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            24,
+            255
+          ],
+          "weapon_type": "dadao",
+          "scale": 1.08,
+          "crimson_sash": true,
+          "id": "chief",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1680,
+              "facing": -1,
+              "pose": "chief_overhead_chop"
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b1",
+          "scale": 0.96,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1900,
+              "facing": -1,
+              "pose": "knockback_stumble"
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b2",
+          "scale": 0.94,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2060,
+              "facing": -1,
+              "pose": "knockback_airborne",
+              "y_air": 110,
+              "grounded": false
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b3",
+          "scale": 0.94,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2200,
+              "facing": -1,
+              "pose": "collapse_flat"
+            }
+          ]
+        }
+      ]
+    },
+    "shot2_end": {
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1720,
+          "y": 1300,
+          "zoom": 0.74
+        }
+      ],
+      "characters": [
+        {
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            26,
+            255
+          ],
+          "weapon_type": "branch",
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "id": "shen",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1240,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 106
+              }
+            }
+          ]
+        },
+        {
+          "color": [
+            18,
+            18,
+            20,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            24,
+            255
+          ],
+          "weapon_type": "dadao",
+          "scale": 1.08,
+          "crimson_sash": true,
+          "id": "chief",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1660,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b1",
+          "scale": 0.94,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2040,
+              "facing": -1,
+              "pose": "collapse_flat",
+              "has_weapon": false
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b3",
+          "scale": 0.95,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2210,
+              "facing": 1,
+              "pose": "knockback_seated"
+            }
+          ]
+        }
+      ],
+      "leaves": [
+        {
+          "x": 1790,
+          "y": 1230
+        },
+        {
+          "x": 1900,
+          "y": 1150,
+          "phase": 2
+        },
+        {
+          "x": 1560,
+          "y": 1330,
+          "phase": 4
+        },
+        {
+          "x": 1980,
+          "y": 1300,
+          "phase": 1.2
+        }
+      ],
+      "props": [
+        {
+          "kind": "dadao_ground",
+          "x": 1810,
+          "y": 1634,
+          "angle": 8
+        }
+      ]
+    },
+    "intro_story": {
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1720,
+          "y": 1300,
+          "zoom": 0.74
+        }
+      ],
+      "characters": [
+        {
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            26,
+            255
+          ],
+          "weapon_type": "branch",
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "id": "shen",
+          "keyframes": [
+            {
+              "t": 0.0,
+              "x": 1230,
+              "facing": 1,
+              "pose": "spear_rest"
+            },
+            {
+              "t": 1.45,
+              "x": 1230,
+              "facing": 1,
+              "pose": "spear_rest"
+            },
+            {
+              "t": 2.2,
+              "x": 1230,
+              "facing": 1,
+              "pose": "spear_guard",
+              "ease": "ease_out"
+            },
+            {
+              "t": 2.7,
+              "x": 1230,
+              "facing": 1,
+              "pose": "spear_guard"
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b1",
+          "scale": 0.96,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1760,
+              "facing": -1,
+              "pose": "bandit_crouch_rush"
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b2",
+          "scale": 0.94,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1955,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "pose_override": {
+                "torso": 34
+              }
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b3",
+          "scale": 0.97,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2140,
+              "facing": -1,
+              "pose": "bandit_crouch_rush"
+            }
+          ]
+        },
+        {
+          "color": [
+            18,
+            18,
+            20,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            24,
+            255
+          ],
+          "weapon_type": "dadao",
+          "scale": 1.08,
+          "crimson_sash": true,
+          "id": "chief",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2320,
+              "facing": -1,
+              "pose": "bandit_crouch_rush",
+              "pose_override": {
+                "weapon_ang": 160
+              }
+            }
+          ]
+        }
+      ],
+      "duration": 2.7,
+      "dialogues": [
+        {
+          "style": "caption",
+          "position": "top_title",
+          "text": "《火柴人江湖》样片 · 竹林借路",
+          "t_start": 0.0,
+          "t_end": 2.6,
+          "fade_in": 0.2,
+          "fade_out": 0.25
+        },
+        {
+          "style": "bubble",
+          "speaker": "chief",
+          "text": "站住！留下买路财！",
+          "t_start": 0.25,
+          "t_end": 1.35,
+          "fade_in": 0.12,
+          "fade_out": 0.12,
+          "accent": [
+            176,
+            36,
+            44,
+            245
+          ],
+          "dx": -40
+        },
+        {
+          "style": "bubble",
+          "speaker": "shen",
+          "text": "借路一过，如何？",
+          "t_start": 1.45,
+          "t_end": 2.45,
+          "fade_in": 0.12,
+          "fade_out": 0.15,
+          "accent": [
+            29,
+            99,
+            220,
+            245
+          ]
+        }
+      ],
+      "emotions": [
+        {
+          "kind": "glint",
+          "target": "shen",
+          "t_start": 1.7,
+          "t_end": 2.5,
+          "dx": 34,
+          "dy": -62
+        }
+      ],
+      "pin_last": {
+        "scene": "shot1_start",
+        "t": 0.0
+      }
+    },
+    "outro_story": {
+      "camera_keyframes": [
+        {
+          "t": 0,
+          "x": 1720,
+          "y": 1300,
+          "zoom": 0.74
+        },
+        {
+          "t": 2.3,
+          "x": 1640,
+          "y": 1320,
+          "zoom": 0.8,
+          "ease": "ease_in_out"
+        }
+      ],
+      "characters": [
+        {
+          "color": [
+            29,
+            99,
+            220,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            26,
+            255
+          ],
+          "weapon_type": "branch",
+          "headband": true,
+          "headband_color": [
+            34,
+            196,
+            214,
+            255
+          ],
+          "id": "shen",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1240,
+              "facing": 1,
+              "pose": "spear_lunge_finish",
+              "pose_override": {
+                "weapon_ang": 106
+              }
+            }
+          ]
+        },
+        {
+          "color": [
+            18,
+            18,
+            20,
+            255
+          ],
+          "weapon_color": [
+            22,
+            22,
+            24,
+            255
+          ],
+          "weapon_type": "dadao",
+          "scale": 1.08,
+          "crimson_sash": true,
+          "id": "chief",
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 1660,
+              "facing": -1,
+              "pose": "shock_lean_back",
+              "has_weapon": false
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b1",
+          "scale": 0.94,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2040,
+              "facing": -1,
+              "pose": "collapse_flat",
+              "has_weapon": false
+            }
+          ]
+        },
+        {
+          "color": [
+            26,
+            26,
+            26,
+            255
+          ],
+          "weapon_color": [
+            24,
+            24,
+            26,
+            255
+          ],
+          "weapon_type": "dadao",
+          "id": "b3",
+          "scale": 0.95,
+          "keyframes": [
+            {
+              "t": 0,
+              "x": 2210,
+              "facing": 1,
+              "pose": "knockback_seated"
+            }
+          ]
+        }
+      ],
+      "leaves": [
+        {
+          "x": 1790,
+          "y": 1230,
+          "vx": -14.0,
+          "vy": 20.0,
+          "sway": 14.0,
+          "spin": 28.0
+        },
+        {
+          "x": 1900,
+          "y": 1150,
+          "phase": 2,
+          "vx": -14.0,
+          "vy": 20.0,
+          "sway": 14.0,
+          "spin": 28.0
+        },
+        {
+          "x": 1560,
+          "y": 1330,
+          "phase": 4,
+          "vx": -14.0,
+          "vy": 20.0,
+          "sway": 14.0,
+          "spin": 28.0
+        },
+        {
+          "x": 1980,
+          "y": 1300,
+          "phase": 1.2,
+          "vx": -14.0,
+          "vy": 20.0,
+          "sway": 14.0,
+          "spin": 28.0
+        }
+      ],
+      "props": [
+        {
+          "kind": "dadao_ground",
+          "x": 1810,
+          "y": 1634,
+          "angle": 8
+        }
+      ],
+      "duration": 2.3,
+      "dialogues": [
+        {
+          "style": "caption",
+          "position": "bottom",
+          "text": "「青云门不要的人，江湖收。」",
+          "subtext": "— 沈青衣 · 下集待续 —",
+          "t_start": 0.35,
+          "t_end": 2.3,
+          "fade_in": 0.45,
+          "fade_out": 0.0
+        }
+      ],
+      "pin_first": {
+        "scene": "shot2_end",
+        "t": 0.0
+      }
+    }
+  },
+  "keyframes": [
+    {
+      "name": "ref_shot1_start",
+      "scene": "shot1_start",
+      "t": 0.0,
+      "ui": false
+    },
+    {
+      "name": "ref_shot2_start",
+      "scene": "shot2_start",
+      "t": 0.0,
+      "ui": false
+    },
+    {
+      "name": "ref_shot2_end",
+      "scene": "shot2_end",
+      "t": 0.0,
+      "ui": false
+    }
+  ]
+}

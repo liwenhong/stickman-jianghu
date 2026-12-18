@@ -1,0 +1,35 @@
+{
+  "output": "output/hybrid_shen_qingyi_ep01.mp4",
+  "duration": 16.0667,
+  "segments": [
+    {
+      "index": 0,
+      "source": "/workspace/stickman-jianghu/hybrid_assets/shen_qingyi/intro_story.mp4",
+      "start": 0.0,
+      "end": 3.5,
+      "frames": 105
+    },
+    {
+      "index": 1,
+      "source": "hybrid_assets/shen_qingyi/ai_shot1.mp4",
+      "start": 3.5,
+      "end": 8.5333,
+      "frames": 151
+    },
+    {
+      "index": 2,
+      "source": "hybrid_assets/shen_qingyi/ai_shot2.mp4",
+      "start": 8.5333,
+      "end": 13.5667,
+      "frames": 151
+    },
+    {
+      "index": 3,
+      "source": "/workspace/stickman-jianghu/hybrid_assets/shen_qingyi/outro_story.mp4",
+      "start": 13.5667,
+      "end": 16.0667,
+      "frames": 75
+    }
+  ],
+  "audio_wav": "/tmp/hybrid_stitch_yq4eouto/unified.wav"
+}

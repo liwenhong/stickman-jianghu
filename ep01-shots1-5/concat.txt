@@ -1,0 +1,5 @@
+file '/home/hatch/workspace/goals/goal-4/ep01-shots1-5/shot1.mp4'
+file '/home/hatch/workspace/goals/goal-4/ep01-shots1-5/shot2.mp4'
+file '/home/hatch/workspace/goals/goal-4/ep01-shots1-5/shot3.mp4'
+file '/home/hatch/workspace/goals/goal-4/ep01-shots1-5/shot4.mp4'
+file '/home/hatch/workspace/goals/goal-4/ep01-shots1-5/shot5.mp4'
